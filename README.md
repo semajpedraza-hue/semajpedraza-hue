@@ -1,4 +1,5 @@
-# Hello, I'm Semaj
+Cybersecurity Professional Statement- Semaj Pedraza
+
 www.linkedin.com/in/semaj-p-332a42325
 
 [Breif introductionm]
